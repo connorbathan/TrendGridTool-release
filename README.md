@@ -31,7 +31,7 @@ The installed app checks this repository when it starts and shows a bar when a n
 - A point on a field panel gets its trend log in that panel.
 - A field-bus (MS/TP) device logs in the panel it hangs off.
 - A **3rd party device** can't hold trend logs itself. When you add its points to the build list you choose the Siemens panel that will hold them. The log records the point in the other device across BACnet.
-- Logs the tool creates carry the description `Created by Trend Grid Tool`. The tool only ever removes logs it made.
+- New logs get no tag in Desigo (the description is left empty). The tool remembers the logs it builds (panel, number and name) in the project file and only ever removes those. Logs made by versions before 0.4.1 carry the description `Created by Trend Grid Tool` and are still recognised. Open the same project to remove logs later; a lost project means the tool can't tell which logs are its own.
 
 ## What it will not do
 
